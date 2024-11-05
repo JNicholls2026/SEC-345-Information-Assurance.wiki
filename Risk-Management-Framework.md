@@ -19,3 +19,9 @@ Step 5 - Assess - Determine if the controls are implemented properly/producing t
 Step 6 - Authorize - Determine risk and decide if you will live with some risk/is it acceptable
 
 Step 7 - Monitor -  Continuously monitor these controls to ensure minimal risk
+
+## Strategies
+
+Qualitative - scenario based (has more detail/context)
+
+Quantitative - assigning values to all assets in a network
